@@ -20,11 +20,9 @@ Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało 
 - trzeci suwak obraca narzędziem.
 3) Graf przedstawiający zależności węzłów i tematów:
 
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/rosgraph.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/rosgraph.png)
 
 4) Wizualizacja robota w programie rviz:
 
 .
-.
-
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/Screenshot%20from%202021-04-11%2021-03-32.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-11%2021-03-32.png)
