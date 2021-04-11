@@ -1,1 +1,20 @@
-Uzupełnić
+Aby uruchomić programy, należy pobrać paczkę do swojej przestrzeni roboczej i zbudować paczkę za pomocą komendy 
+"colcon build --symlink-install --packages-select anro_lab2_pd".
+
+W celu ustawienia długości członów manipuatora należy w pliku "param.yaml" ustawić pożądane wartości:
+D - długość członu pierwszego (pionowego),
+A - długość członu drugiego (poziomego),
+B - długość narzędzia.
+
+*Uwaga: po każdej zmianie długości członów należy zbudować paczkę komendą wyżej - każde zbudowanie nadpisuje nowe parametry do plików.
+
+1) Wersja statyczna:
+Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało się paczkę i uruchomić plik launch komendą
+"ros2 launch anro_lab2_pd static.xacro.launch.py". W wizualizatorze RVIZ wyświetli się trójkolorowy manipulator o zadanych długościach.
+
+2) Wersja ruchoma:
+Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało się paczkę i uruchomić plik launch komendą
+"ros2 launch anro_lab2_pd movable.xacro.launch.py". Wizualizator RVIZ wyświetli manipulator, którego wszystkie człony będą wychodzić z punktu (0, 0, 0) i będą białe. W osobynm terminalu, w tej samej lokalizacji należy uruchomić plik sterujący komendą "ros2 launch anro_lab2_pd joint_state_publisher.launch.py". W wizualizatorze manipulator powinien ustawić się we właściwej pozycji, co będzie widoczne za sprawą kolorów, które pojawią się na członach. Pojawi się również osobne okienko z trzema suwakami, które pozwalają odpowiednio sterować manipulatorem:
+- pierwszy suwak porusza podstawą w górę i w dół do połowy długości członu,
+- drugi suwak obraca ramieniem robota,
+- trzeci suwak obraca narzędziem.
