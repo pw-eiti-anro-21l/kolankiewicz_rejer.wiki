@@ -19,6 +19,9 @@ Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało 
 - drugi suwak obraca ramieniem robota,
 - trzeci suwak obraca narzędziem.
 3) Graf przedstawiający zależności węzłów i tematów:
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/rosgraph.png)
+
 4) Wizualizacja robota:
+.
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/Screenshot%20from%202021-04-11%2021-03-32.png)
