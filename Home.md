@@ -6,6 +6,6 @@ Welcome to the kolankiewicz_rejer wiki!
 
 [Lab3](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-3)
 
-[Lab 4](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-4)
+[Lab4](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-4)
 
 
