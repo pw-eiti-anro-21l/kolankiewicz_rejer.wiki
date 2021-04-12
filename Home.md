@@ -1,8 +1,8 @@
 Welcome to the kolankiewicz_rejer wiki!
 
-[Lab1](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/anro_lab1_pd)
+[Lab1](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-1)
 
-[Lab2](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/anro_lab2_pd)
+[Lab2](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-2)
 
 [Lab3](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-3)
 
