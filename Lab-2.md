@@ -26,3 +26,7 @@ Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało 
 
 .
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-11%2021-03-32.png)
+
+5) Wykres przedstawiający pełen zakres ruchu przegubów. Przegub typu prismatic - joint_states/position[0]- porusza się w zakresie od 0 do -1. Dwóm przegubom typu continous odpowiadają pozostałe przebiegi - zakres od -pi do pi.
+
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/rqt_plot_lab2.png)
