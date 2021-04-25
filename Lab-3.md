@@ -2,13 +2,14 @@ Aby uruchomić program, należy pobrać paczkę "anro_lab3_pd" do swojego środo
 
 W celu uruchomienia symulacji w RVIZie należy w środowisku roboczym wprowadzić komendę ". install/setup.bash" w każdym włączonym terminalu. Paczkę z wizualizatorem RVIZ uruchamiamy przez "ros2 launch anro_lab3_pd movable.xacro.launch.py", a paczkę sterującą w osobnym terminalu przez "ros2 launch anro_lab3_pd joint_state_publisher.launch.py".
 
-Uwaga1: W plikach "NONKDL_DKIN.py" i "KDL_DKIN.py" znajduje się odniesienie do pliku znajdującego się w paczce "dh_matrix.txt". Może zdarzyć się, że program nie będzie wyświetlał części symulacji, ponieważ nie zczytuje właściwego pliku. W takiej sytuacji należy w obu tych plikach wprowadzić w odpowiednim miejscu ścieżkę bezwzględną do pliku w swoim komputerze.
-
 Oba węzły odczytują parametry DH bezpośrednio z pliku "dh_matrix.txt". Od tego momentu zależnie od węzła wykorzystywane są inne narzędzia, by te parametry i informacje z tematu JointState przekształcić na pozycję końcówki:
 
 1. NONKDL_DKIN: z każdego wiersza macierzy DH tworzona jest macierz translacji za pomocą biblioteki mathutils. Macierze te są liczone w każdej iteracji kodu z poprawką na odczytane z tematu "JointState" wartości przesunięcia / obrotu stawów manipulatora. Na koniec obliczamy iloczyn wszystkich macierzy translacji, po czym z tej macierzy za pomocą metod "to_quaternion()" i "to_translation()" pobieramy informacje o położeniu i orientacji końcowego układu współrzędnych, które to publikujemy na temacie "PoseStamped/nonkdl_pose".
 
 2. KDL_DKIN: biblioteka PyKDL pozwala użyć bezpośredniej metody "Frame.DH(a, alfa, d, theta)" by uzyskać macierze rotacji i translacji z każdego wiersza parametrów DH. Tworzymy łańcuch jointów i ramek (obiekty charakterystyczne dla biblioteki PyKDL: joint określa typ zmiany układu, np. przesuwny, obrotowy, frame określa położenie i rotację obiektu względem zera poprzedniej ramki, chain określa zbiór segmentów układu (joint+frame)), gdzie w naszym przypadku ramki to kolejne macierze obliczone metodą Frame.DH(), a jointy są określone dla naszego manipulatora bezpośrednio z modelu. Później tworzymy krotkę wartości na jointach pobierane z "JointStates". Tą krotkę wartości wraz z łańcuchem reprezentującym nasz manipulator wrzucamy do solvera ChainFkSolverPos_recursive, który zwraca ramkę końcową względem pierwszej, czyli określa bezpośrednio położenie końcówki względem bazy układu. Pobieramy z tej ramki odpowiednie informacje w postaci kwaternionu i wektora translacji i dane te publikujemy na "PoseStamped/kdl_pose".
+
+Graf zalezności węzłów i tematów:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/rosgraph_lab3.png)
 
 W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można podświetlić lub schować odpowiednie części wizualizacji:
  - RobotModel pokazuje części manipulatora w postaci połączonych boxów;
