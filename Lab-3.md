@@ -8,7 +8,7 @@ Oba węzły odczytują parametry DH bezpośrednio z pliku "dh_matrix.txt". Od te
 
 2. KDL_DKIN: biblioteka PyKDL pozwala użyć bezpośredniej metody "Frame.DH(a, alfa, d, theta)" by uzyskać macierze rotacji i translacji z każdego wiersza parametrów DH. Tworzymy łańcuch jointów i ramek (obiekty charakterystyczne dla biblioteki PyKDL: joint określa typ zmiany układu, np. przesuwny, obrotowy, frame określa położenie i rotację obiektu względem zera poprzedniej ramki, chain określa zbiór segmentów układu (joint+frame)), gdzie w naszym przypadku ramki to kolejne macierze obliczone metodą Frame.DH(), a jointy są określone dla naszego manipulatora bezpośrednio z modelu. Później tworzymy krotkę wartości na jointach pobierane z "JointStates". Tą krotkę wartości wraz z łańcuchem reprezentującym nasz manipulator wrzucamy do solvera ChainFkSolverPos_recursive, który zwraca ramkę końcową względem pierwszej, czyli określa bezpośrednio położenie końcówki względem bazy układu. Pobieramy z tej ramki odpowiednie informacje w postaci kwaternionu i wektora translacji i dane te publikujemy na "PoseStamped/kdl_pose".
 
-Graf zalezności węzłów i tematów:
+Graf zależności węzłów i tematów:
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/rosgraph_lab3.png)
 
 W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można podświetlić lub schować odpowiednie części wizualizacji:
