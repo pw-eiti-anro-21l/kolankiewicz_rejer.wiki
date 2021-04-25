@@ -17,6 +17,11 @@ W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można pod�
 
 Odpowiednie elementy można włączać i wyłączać, aby pozostałe były lepiej widoczne. Gdy wszystkie układy są włączone na ekranie widać manipulator, z którego końcówki wychodzą narzędzie oraz dwa powiększone ukłądy współrzędnych z NONKDL i KDL.
 
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-25.png)
+
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-29.png)
+
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-33.png)
 
 
 
