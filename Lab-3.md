@@ -14,6 +14,7 @@ W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można pod�
  - RobotModel pokazuje części manipulatora w postaci połączonych boxów;
  - TF pokazuje układy współrzędnych kolejnych jointów manipulatora połączonych cienkiki strzałkami;
  - Pose pokazuje się dwa razy, raz na temacie "nonkdl_pose", raz na temacie "kdl_pose", odpowiednie Pose pokazują położenie końcówki obliczone za pomocą węzłów NONKDL i KDL w postaci trójki strzałek wskazujących zorientowanie końcówki, a których wspólny początek określa położenie względem zera RVIZa.
+
 Odpowiednie elementy można włączać i wyłączać, aby pozostałe były lepiej widoczne. Gdy wszystkie układy są włączone na ekranie widać manipulator, z którego końcówki wychodzą narzędzie oraz dwa powiększone ukłądy współrzędnych z NONKDL i KDL.
 
 
