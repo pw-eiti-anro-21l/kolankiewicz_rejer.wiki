@@ -10,6 +10,11 @@ Oba węzły odczytują parametry DH bezpośrednio z pliku "dh_matrix.txt". Od te
 
 2. KDL_DKIN: biblioteka PyKDL pozwala użyć bezpośredniej metody "Frame.DH(a, alfa, d, theta)" by uzyskać macierze rotacji i translacji z każdego wiersza parametrów DH. Tworzymy łańcuch jointów i ramek (obiekty charakterystyczne dla biblioteki PyKDL: joint określa typ zmiany układu, np. przesuwny, obrotowy, frame określa położenie i rotację obiektu względem zera poprzedniej ramki, chain określa zbiór segmentów układu (joint+frame)), gdzie w naszym przypadku ramki to kolejne macierze obliczone metodą Frame.DH(), a jointy są określone dla naszego manipulatora bezpośrednio z modelu. Później tworzymy krotkę wartości na jointach pobierane z "JointStates". Tą krotkę wartości wraz z łańcuchem reprezentującym nasz manipulator wrzucamy do solvera ChainFkSolverPos_recursive, który zwraca ramkę końcową względem pierwszej, czyli określa bezpośrednio położenie końcówki względem bazy układu. Pobieramy z tej ramki odpowiednie informacje w postaci kwaternionu i wektora translacji i dane te publikujemy na "PoseStamped/kdl_pose".
 
+W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można podświetlić lub schować odpowiednie części wizualizacji:
+ - RobotModel pokazuje części manipulatora w postaci połączonych boxów;
+ - TF pokazuje układy współrzędnych kolejnych jointów manipulatora połączonych cienkiki strzałkami;
+ - Pose pokazuje się dwa razy, raz na temacie "nonkdl_pose", raz na temacie "kdl_pose", odpowiednie Pose pokazują położenie końcówki obliczone za pomocą węzłów NONKDL i KDL w postaci trójki strzałek wskazujących zorientowanie końcówki, a których wspólny początek określa położenie względem zera RVIZa.
+Odpowiednie elementy można włączać i wyłączać, aby pozostałe były lepiej widoczne. Gdy wszystkie układy są włączone na ekranie widać manipulator, z którego końcówki wychodzą narzędzie oraz dwa powiększone ukłądy współrzędnych z NONKDL i KDL.
 
 
 
