@@ -1,7 +1,7 @@
 Aby uruchomić programy, należy pobrać paczkę do swojej przestrzeni roboczej i zbudować paczkę za pomocą komendy 
 "colcon build --symlink-install --packages-select anro_lab2_pd".
 
-W celu ustawienia długości członów manipulatora należy w pliku "dh_matrix.txt" wprowadzić parametry DH według kolejności w pierwszej linijce i uruchomić program "dh_converter.py". Program ten konwertuje przekazane parametry DH na odpowiednie translacje i rotacje kolejnych członów i stawów. Wartości te zapisuje w pliku "param.yaml", skąd te wartości są pobierane do plików xacro. W przypadku problemów z modyfikacją parametrów należy upewnić się, że ścieżki plików w konwerterze są wpisane poprawnie.
+W celu ustawienia długości członów manipulatora należy w pliku "dh_matrix.txt" wprowadzić parametry DH według kolejności w pierwszej linijce. Parametry DH są konwertowane na odpowiednie translacje i rotacje kolejnych członów i stawów. Wartości te zapisuje w pliku "param.yaml", skąd te wartości są pobierane do plików xacro.
 
 *Uwaga: po każdej zmianie długości członów należy zbudować paczkę komendą wyżej - każde zbudowanie nadpisuje nowe parametry do plików.
 
