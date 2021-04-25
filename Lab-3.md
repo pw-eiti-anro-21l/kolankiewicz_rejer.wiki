@@ -16,11 +16,11 @@ W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można pod�
  - Pose pokazuje się dwa razy, raz na temacie "nonkdl_pose", raz na temacie "kdl_pose", odpowiednie Pose pokazują położenie końcówki obliczone za pomocą węzłów NONKDL i KDL w postaci trójki strzałek wskazujących zorientowanie końcówki, a których wspólny początek określa położenie względem zera RVIZa.
 
 Odpowiednie elementy można włączać i wyłączać, aby pozostałe były lepiej widoczne. Gdy wszystkie układy są włączone na ekranie widać manipulator, z którego końcówki wychodzą narzędzie oraz dwa powiększone ukłądy współrzędnych z NONKDL i KDL.
-
+Wizualizacja robota ora zpozycji uzyskanej za pomocą węzła kdl i nonkdl:
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-25.png)
-
+Wizualizacja z wyłączonym kdl:
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-29.png)
-
+Wizualizacja samego robota:
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-33.png)
 
 
