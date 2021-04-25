@@ -1,1 +1,0 @@
-Aby uruchomić programy, należy pobrać paczkę "anro_lab3_pd" do swojego środowiska roboczego i zbudować ją za pomocą komendy "colcon build --symlink-install --packages-select anro_lab3_pd".
