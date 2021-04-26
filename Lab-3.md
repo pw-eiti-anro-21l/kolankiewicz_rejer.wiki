@@ -25,6 +25,8 @@ Wizualizacja samego robota:
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-33.png)
 
 Wykresy z rqt_plot na tle analogicznych sterowń na temacie /joint_states:
+
+
 Temat kdl_pose/pose/position:
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/kdl_position.png)
 Temat kdl_pose/pose/orientation:
