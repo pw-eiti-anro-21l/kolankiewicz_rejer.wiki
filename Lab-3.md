@@ -18,11 +18,11 @@ W wizualizatorze RVIZ w liście opcji wyświetlania po lewej stronie można pod�
 
 Odpowiednie elementy można włączać i wyłączać, aby pozostałe były lepiej widoczne. Gdy wszystkie układy są włączone na ekranie widać manipulator, z którego końcówki wychodzą narzędzie oraz dwa powiększone układy współrzędnych z NONKDL i KDL.
 Wizualizacja robota oraz pozycji uzyskanej za pomocą węzła kdl i nonkdl:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-25.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/kdl_nonkdl_robot.png)
 Wizualizacja z wyłączonym kdl:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-29.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/nonkdl_robot.png)
 Wizualizacja samego robota:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/Screenshot%20from%202021-04-26%2000-19-33.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/robot.png)
 
 Wykresy z rqt_plot na tle analogicznych sterowań na temacie /joint_states (za każdym razem sterowanie pierwszego suwaka zmieniało się z 0 na -1, drugiego i trzeciego z 0 na pi):
 
