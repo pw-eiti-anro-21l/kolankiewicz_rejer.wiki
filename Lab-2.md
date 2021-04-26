@@ -11,7 +11,7 @@ Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało 
 
 2) Wersja ruchoma:
 Należy w nowym terminalu wejść do przestrzeni roboczej, w której zbudowało się paczkę i uruchomić plik launch komendą
-"ros2 launch anro_lab2_pd movable.xacro.launch.py". Wizualizator RVIZ wyświetli manipulator, którego wszystkie człony będą wychodzić z punktu (0, 0, 0) i będą białe. W osobynm terminalu, w tej samej lokalizacji należy uruchomić plik sterujący komendą "ros2 launch anro_lab2_pd joint_state_publisher.launch.py". W wizualizatorze manipulator powinien ustawić się we właściwej pozycji, co będzie widoczne za sprawą kolorów, które pojawią się na członach. Pojawi się również osobne okienko z trzema suwakami, które pozwalają odpowiednio sterować manipulatorem:
+"ros2 launch anro_lab2_pd movable.xacro.launch.py". Wizualizator RVIZ wyświetli manipulator, którego wszystkie człony będą wychodzić z punktu (0, 0, 0) i będą białe. W osobnym terminalu, w tej samej lokalizacji należy uruchomić plik sterujący komendą "ros2 launch anro_lab2_pd joint_state_publisher.launch.py". W wizualizatorze manipulator powinien ustawić się we właściwej pozycji, co będzie widoczne za sprawą kolorów, które pojawią się na członach. Pojawi się również osobne okienko z trzema suwakami, które pozwalają odpowiednio sterować manipulatorem:
 - pierwszy suwak porusza podstawą w górę i w dół na długość członu,
 - drugi suwak obraca ramieniem robota,
 - trzeci suwak obraca narzędziem.
