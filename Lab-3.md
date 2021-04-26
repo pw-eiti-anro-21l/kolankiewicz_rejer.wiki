@@ -27,14 +27,11 @@ Wizualizacja samego robota:
 Wykresy z rqt_plot na tle analogicznych sterowań na temacie /joint_states (za każdym razem sterowanie pierwszego suwaka zmieniało się z 0 na -1, drugiego i trzeciego z 0 na pi):
 
 
-Temat kdl_pose/pose/position:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/kdl_position.png)
-Temat kdl_pose/pose/orientation:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/kdl_orientation.png)
-Temat nonkdl_pose/pose/position:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/nonkdl_position.png)
-Temat nonkdl_pose/pose/orientation:
-![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/kdl_orientation.png)
+Porównanie pozycji otrzymanej na temacie nonkdl_pose/pose/position i kdl_pose/pose/position:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/position_comparison.png)
+Porównanie orientacji otrzymanej na temacie nonkdl_pose/pose/orientation i kdl_pose/pose/orientation:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/orientation_comparison.png)
+
 
 Porównując parami przebiegi pozycji i orientacji dla tematów /nonkdl_pose i /kdl_pose można zauważyć, że odpowiedzi układów są takie same z dokładnością do jakości sterowania ręcznego, co oznacza, że oba węzły KDL i NONKDL zwracają ten sam wynik.
 
