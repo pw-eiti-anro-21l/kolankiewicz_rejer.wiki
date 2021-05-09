@@ -3,6 +3,7 @@ Aby uruchomić program, należy pobrać paczki "anro_lab4_pd" oraz "lab4_interfa
 Aby uruchomić węzły interpolujące ruch, należy w środowisku roboczym wprowadzić komendę "ros2 run anro_lab4_pd *nazwa węzła*", gdzie:
 - w przypadku przestrzeni konfiguracyjnej (jint) należy wprowadzić do jednego terminala "jintService", a do drugiego "jintClient *parametry*", gdzie klient jinta przyjmuje 5 parametrów: joint1 (od 0 do -1), joint2 (od -pi do pi), joint3 (od -pi do pi), czas (>0) i metoda ("linear"/"polynomial");
 - w przypadku przestrzeni operacyjnej (oint) należy wprowadzić do jednego terminala "ointService", a do drugiego "ointClient *parametry*", gdzie klient ointa przyjmuje 8 parametrów: położenie xyz (3 floaty), orientacja rpy(3 floaty), czas (>0) i metoda ("linear"/"polynomial").
+
 Oba węzły interpolują ze stałą częstotliwością 20Hz.
 
 Serwisy obu przestrzeni pobierają dane od odpowiadających klientów, po czym zależnie od wybranej opcji obliczają, jakie kolejne pozycje powinien przyjmować robot / układ współrzędnych i pozycje te publikuje na odpowiednim temacie: jint na joint_states, oint na pose_stamped. W celu zaznaczenia trasy interpolacji markerem w przypadku jinta posłużyliśmy się funkcjami KDL_DKIN, które wzięliśmy z poprzedniego laboratorium, ponieważ marker przyjmuje informacje z tematu pose_stamped. Funkcje KDL-owskie pozwoliły nam na przełożenie informacji z joint_states na pose_stamped dla markera i odpowiednio zaznaczać położenie końcówki.
@@ -11,9 +12,10 @@ Serwisy obu przestrzeni pobierają dane od odpowiadających klientów, po czym z
 Aby wyznaczyć kolejne pozycje interpolacji liniowej należy znać pozycję początkową i końcową i ilość dostępnych kroków interpolacji (ilość kroków = czas * częstotliwość). Ponieważ w każdym kroku chcemy, aby pozycja końcówki robota albo układu współrzędnych zmieniała się o tyle samo w każdym kroku, wystarczy podzielić potrzebny do pokonania dystans i w każdym kroku publikować pozycję o krok dalszą.
 
 2. Interpolacja wielomianowa:
-Podobnie, jak w przypadku liniowym musiy znać pozycję początkową i końcową oraz czas, jakim dysponujemy do pokonania dystansu (ilość kroków). Położenie końcówki / układu współrzędnych chcemy interpolować funkcją trzeciego stopnia taką, aby prędkość (funkcja kwadratowa będąca pochodną funkcji położenia) była równa 0 w chwili 0 i w chwili kończącej ruch. Po wykonaniu obliczeń otrzymujemy, że funkcja, jakiej poszukujemy, jest postaci ax^3+bx^2, gdzie:
+Podobnie, jak w przypadku liniowym musimy znać pozycję początkową i końcową oraz czas, jakim dysponujemy do pokonania dystansu (ilość kroków). Położenie końcówki / układu współrzędnych chcemy interpolować funkcją trzeciego stopnia taką, aby prędkość (funkcja kwadratowa będąca pochodną funkcji położenia) była równa 0 w chwili 0 i w chwili kończącej ruch. Po wykonaniu obliczeń otrzymujemy, że funkcja, jakiej poszukujemy, jest postaci ax^3+bx^2, gdzie:
 - a = -2*dystans/(ilość_kroków)^3;
 - b = 3*dystans/(ilość_kroków)^2;
+
 przy założeniu, że ruch zaczyna się w chwili 0 i zaczyna w pozycji 0. Mając te współczynniki możemy odnajdywać kolejne położenia, podstawiając numer kroku do funkcji kwadratowej i dodając do wyniku offset, czyli pozycję początkową.
 
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/przykladowa_trajektoria2.png)
