@@ -28,20 +28,27 @@ Przykładowa trajektoria ruchu w przestrzeni operacyjnej:
 
 
 Analiza interpolacji ruchów przy użyciu rqt_plot:
+
 - przestrzeń konfiguracyjna / interpolacja liniowa:
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20linear.png)
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20linear%20states.png)
 
 - przestrzeń konfiguracyjna / interpolacja wielomianowa:
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20polynomial.png)
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20polynomial%20states.png)
 
-- przestrzeń operacyjna / interpolacja liniowa:
+- przestrzeń operacyjna / interpolacja liniowa (pozycja i orientacja*):
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20linear.png)
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20linear%20position.png)
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20linear%20orientation.png)
 
-- przestrzeń operacyjna / interpolacja wielomianowa:
+- przestrzeń operacyjna / interpolacja wielomianowa (pozycja i orientacja*):
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20polynomial.png)
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20polynomial%20position.png)
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20polynomial%20orientation.png)
+
+* Warto zauważyć, że wykresy orientacji nie przypominają przebiegiem zarówno funkcji liniowej ani oczekiwanej funkcji wielomianowej. Dzieje się tak w związku z tym, że użytkownik oraz program przeliczają orientację układu współrzędnych za pomocą kątów RPY, jednak format wiadomości PoseStamped przyjmuje jako orientację kwaternion. Ponieważ przeliczanie RPY na kwaternion nie jest najprostszą funkcją matematyczną, przebiegi funkcji kwaternionu w czasie nie będą przypominać, niestety, liniowych bądź wielomianowych zmian kątów RPY.
