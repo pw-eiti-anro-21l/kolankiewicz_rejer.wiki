@@ -16,3 +16,4 @@ Podobnie, jak w przypadku liniowym musiy znać pozycję początkową i końcową
 - b = 3*dystans/(ilość_kroków)^2;
 przy założeniu, że ruch zaczyna się w chwili 0 i zaczyna w pozycji 0. Mając te współczynniki możemy odnajdywać kolejne położenia, podstawiając numer kroku do funkcji kwadratowej i dodając do wyniku offset, czyli pozycję początkową.
 
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/przykladowa_trajektoria2.png)
