@@ -29,6 +29,19 @@ Przykładowa trajektoria ruchu w przestrzeni operacyjnej:
 
 Analiza interpolacji ruchów przy użyciu rqt_plot:
 - przestrzeń konfiguracyjna / interpolacja liniowa:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20linear.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20linear%20states.png)
+
 - przestrzeń konfiguracyjna / interpolacja wielomianowa:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20polynomial.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/jint%20polynomial%20states.png)
+
 - przestrzeń operacyjna / interpolacja liniowa:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20linear.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20linear%20position.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20linear%20orientation.png)
+
 - przestrzeń operacyjna / interpolacja wielomianowa:
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20polynomial.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20polynomial%20position.png)
+![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/oint%20polynomial%20orientation.png)
