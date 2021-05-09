@@ -19,11 +19,16 @@ Podobnie, jak w przypadku liniowym musimy znać pozycję początkową i końcow�
 przy założeniu, że ruch zaczyna się w chwili 0 i zaczyna w pozycji 0. Mając te współczynniki możemy odnajdywać kolejne położenia, podstawiając numer kroku do funkcji kwadratowej i dodając do wyniku offset, czyli pozycję początkową.
 
 Przykładowa trajektoria ruchu w przestrzeni konfiguracyjnej:
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/przykladowa_trajektoria2.png)
 
 Przykładowa trajektoria ruchu w przestrzeni operacyjnej:
+
 ![](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/blob/main/screens/lab_4/trajketoria_uk%C5%82ad_wsp.png)
+
 
 Analiza interpolacji ruchów przy użyciu rqt_plot:
 - przestrzeń konfiguracyjna / interpolacja liniowa:
-- przestrzeń konfiguracyjna / interpolacja liniowa:
+- przestrzeń konfiguracyjna / interpolacja wielomianowa:
+- przestrzeń operacyjna / interpolacja liniowa:
+- przestrzeń operacyjna / interpolacja wielomianowa:
