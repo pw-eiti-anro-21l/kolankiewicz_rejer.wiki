@@ -8,4 +8,6 @@ Welcome to the kolankiewicz_rejer wiki!
 
 [Lab4](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-4)
 
+[Lab5](https://github.com/pw-eiti-anro-21l/kolankiewicz_rejer/wiki/Lab-5)
+
 
